@@ -36,6 +36,10 @@ Here is an example of an animation
                 </Ellipse.Triggers>
             </Ellipse>`
 
-Make sure to include the XML namespaces or the runtime wont be able to read your text
+Make sure to include the XML namespaces or the runtime wont be able to read your text.
+
+## Restrictions on image files
+gif files are not supported so far.
 
 ## Loading an object file
+The runtime uses its config file to locate the the data file.
